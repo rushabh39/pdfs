@@ -1,0 +1,177 @@
+{
+  "meta": {
+    "title": "Dark Editorial Red & Black Podcast Style",
+    "source_name": "video_1.mp4",
+    "duration_seconds": 21.93,
+    "aspect_ratio": "9:16 (source breakdown reel) / 16:9 (analyzed middle edit panel)",
+    "one_line_style": "High-contrast matte black and crimson editorial podcast style with depth-layered typography, crisp geometric frames, and clean subject cutouts."
+  },
+  "whole_video_brief": "This edit is a sharp, high-contrast editorial podcast style built on a strict black, white, and crimson palette. It feels authoritative, intentional, and modern\u2014never chaotic or meme-y. Instead of relying on flashy whip-pans or heavy 3D transitions, it uses hard cuts paired with snappy motion graphics that interact directly with the speaker's silhouette: giant text sitting behind the head, red ribbons sliding out from behind shoulders, and crisp white-bordered focus frames. The rhythm alternates between bold, punchy all-caps statements and quieter, intimate moments (like a delicate handwritten script font) so the pacing breathes naturally with the speaker's delivery.",
+  "detail_lists": {
+    "color_palette": {
+      "background_primary": "#000000 (matte black studio backdrop)",
+      "background_secondary": "#FFFFFF (stark white grid backdrop at 00:16.4)",
+      "accent_bright_red": "#C8102E / #D90429 (keyword highlights, banners, borders)",
+      "accent_deep_crimson": "#7A0C12 / #590004 (background pillars, halo glows, ribbon tails)",
+      "caption_primary": "#FFFFFF (crisp white)",
+      "caption_muted": "#8E8E8E (oversized background text)"
+    },
+    "caption_look": "Primarily clean, bold geometric sans-serif (Montserrat/Gotham/Helvetica Neue feel) in all-caps for punchy keywords, paired with lighter-weight sans-serif for setup phrases. One contrasting delicate white cursive/handwritten script font appears at 00:04.8 and 00:07.6 for personal, reflective lines. No heavy drop shadows or messy outlines; contrast comes from solid red/black backing bars or clean placement over pure black.",
+    "caption_animation": "Fast, clean reveals\u2014letter-by-letter wipes, quick opacity pops, and directional slide-outs from behind the speaker or center frames. No wavy, bouncy, or glitchy per-word jitter. No cursor or pointer.",
+    "caption_placement": "Heavily layered around and behind the person using subject masking: oversized keywords sit behind the speaker's head/shoulders, stacked phrases sit in negative space on the left/right, and banners slide out horizontally from behind a central picture-in-picture frame.",
+    "transitions": "Almost entirely hard cuts synchronized to sentence boundaries and audio beats, letting the motion graphics carry the momentum. Notable visual transitions: 00:13.0 hard cut into desaturated blurred grid + center PiP; 00:16.2\u201300:16.4 quick scale-up of the center PiP into a 15-tile white-background clone grid.",
+    "camera_movement": "Mostly locked-off studio tripod shots with subtle, slow digital push-ins on key emotional lines (e.g., 00:07.6\u201300:10.0) and tight punch-ins on the speaker for emphasis (00:05.8).",
+    "effects_on_person": "Clean background removal/rotoscoping so text and shapes sit behind the speaker; desaturated blurred background with a sharp full-color center PiP cutout (00:13.0); 3x5 duplicated clone grid with the center tile highlighted in red (00:16.4); sharp white-bordered face 'focus loupe' box layered over a slightly dimmed/softened full-frame shot (00:18.8).",
+    "motion_graphics": "V-notched horizontal red ribbon banners, rising/falling dark-red vertical pillars, glowing concentric red halos/grids, thin white-bordered content cards, horizontal red glow bars, segmented keyword boxes, and a 3x5 grid layout with ribbon dividers.",
+    "textures_and_backgrounds": "Pure matte black studio void for most of the reel, one subtle dark-grey architectural grid overlay over blurred B&W footage (00:13.0), and one stark solid white background (00:16.4). No paper grain or grunge textures.",
+    "sound_effects_and_music": "Subtle, moody, minimalist electronic/ambient underscore that stays tucked cleanly underneath the voices (ducked under speech). Light, crisp whooshes and soft UI ticks/pops land on banner slide-outs, text reveals, and the 00:16.4 grid expansion.",
+    "color_grade": "Clean, slightly warm skin tones with high-contrast, crushed blacks so the speakers blend seamlessly into the pure black background."
+  },
+  "five_second_story": [
+    {
+      "range": "00:00.0 \u2013 00:05.0",
+      "description": "Opens on the male host against pure black. A deep red notched ribbon slides out behind him to the right as bold white 'BUILD' reveals letter-by-letter (00:00.0\u201300:00.6), while 'How Can Someone' slides in on the left. At 00:01.6, a hard cut brings in rising and falling dark-red vertical pillars behind him, framing 'A MAIN' (white), 'CHARACTER' (red inside a thin white-bordered box), and 'ENERGY?' (white). At 00:03.0, it cuts to the female guest; a glowing red halo expands behind her head into a curved red-and-black grid while 'WRITE the STORY down' stacks cleanly in the top-left. At 00:04.8, a thin white-bordered black card pops in on the left with casual white handwritten text ('and you don't have to')."
+    },
+    {
+      "range": "00:05.0 \u2013 00:10.0",
+      "description": "The handwritten card holds until 00:05.6, then exits left. At 00:05.8, a tight punch-in on the guest places massive grey-white 'BEGINNING' behind her head with concentric red rings glowing behind her and 'BELIEVE IT / IN THE' flanking her shoulders. At 00:06.6, a hard cut to a two-shot places 'JUST TRUST ME' dead center, with 'TRUST' sitting on a solid red bar tucked behind both speakers. At 00:07.6, the red bar vanishes and a delicate white cursive script writes on letter-by-letter in the black space between them ('Get a piece of paper and a pen and write out') with a gentle camera push-in."
+    },
+    {
+      "range": "00:10.0 \u2013 00:15.0",
+      "description": "At 00:10.4, a hard cut frames the guest on the right with a horizontal red glow stripe behind her. Four white words ('EVEN / IF / IN / THE') pop into individual dark-bordered boxes across the top (00:10.8\u201300:11.0), followed by bold red 'BEGINNING' wiping left-to-right (00:11.2\u201300:11.6) and white 'YOU HAVE TO SAY' underneath (00:11.8\u201300:12.6). At 00:13.0, it cuts to a blurred, black-and-white gridded background with a sharp full-color square PiP of the guest in the center. A red banner slides out left from behind the square ('This would be believed', 00:13.2\u201300:13.8), followed by a matching red banner sliding out right ('And this would be written', 00:14.6\u201300:15.0)."
+    },
+    {
+      "range": "00:15.0 \u2013 00:20.0",
+      "description": "The center PiP and dual banners hold until 00:16.0, then retract as the center square scales up (00:16.2) into a 3x5 grid of 15 cloned video tiles on a stark white background (00:16.4\u201300:18.6). The center tile has a red highlight border, and two horizontal red ribbon strips run between the rows displaying 'BY A VERSION OF' and 'ME THAT DOESN'T EXIST'. At 00:18.8, a hard cut returns to a dark single shot of the guest with a sharp, white-bordered square 'focus loupe' framing her head while the rest of her body is slightly dimmed, paired with stacked 'THAT DOES / BELIEVE IN / THEMSELVES' (red) on the left."
+    },
+    {
+      "range": "00:20.0 \u2013 00:21.9",
+      "description": "At 00:20.2, a final hard cut frames the guest on pure black. Small white 'AND THEY ARE' pops in word-by-word on the left (00:20.2\u201300:20.4), immediately followed by massive, bold crimson 'SUCCESSFUL' spanning the entire frame behind her head and shoulders (00:20.6\u201300:21.8), holding cleanly to the end."
+    }
+  ],
+  "sub_templates": [
+    {
+      "name": "Notched Ribbon Reveal Behind Subject",
+      "start": "00:00.0",
+      "end": "00:01.4",
+      "role": "Hook",
+      "type": "Caption effect / Motion graphic",
+      "description": "A deep crimson horizontal ribbon with a V-notched right tail slides out from behind the speaker's shoulder while a bold all-caps keyword reveals letter-by-letter inside it (00:00.0\u201300:00.6). Simultaneously, a smaller 2\u20133 line setup phrase slides in on the opposite side of the speaker (00:00.2\u201300:00.8).",
+      "colors_fonts_textures_sfx": "Matte black bg (#000000), deep red ribbon (#7A0C12), bold white sans-serif (#FFFFFF). Soft whoosh on ribbon slide.",
+      "generalization": "Already 100% topic-agnostic. Works for any hook question or bold opening claim.",
+      "talking_head_fit": "Speaker is segmented from the background and placed slightly off-center (left or right) so the ribbon emerges cleanly from behind their shoulder.",
+      "elasticity": "For 1 sentence, show the setup phrase + 1 keyword. For 2 sentences, swap the text inside the ribbon on sentence 2 with a quick wipe.",
+      "browser_notes": "Fully browser-native using local person segmentation + simple CSS/Canvas clip-path polygon."
+    },
+    {
+      "name": "Rising Pillars & Boxed Keyword",
+      "start": "00:01.6",
+      "end": "00:02.8",
+      "role": "Hook / Middle",
+      "type": "Caption effect / Motion graphic",
+      "description": "Dark-red vertical rectangular bars rise from the bottom and drop from the top behind the speaker (00:01.8\u201300:02.2), creating an architectural backdrop. Key words appear across the mid-line, with the primary hero word highlighted in bright red inside a thin white-bordered dark box.",
+      "colors_fonts_textures_sfx": "Black bg (#000000), dark crimson pillars (#7A0C12), bright red hero text (#D90429), crisp white secondary text and 1px box border (#FFFFFF). Subtle low thump/whoosh on pillar rise.",
+      "generalization": "Completely topic-agnostic; works for emphasizing any 3\u20135 word phrase.",
+      "talking_head_fit": "Speaker sits center-frame in front of the rising pillars; hero word box sits just beside or slightly tucked behind their shoulder.",
+      "elasticity": "Pillars hold in place while the horizontal text line swaps cleanly for a second sentence.",
+      "browser_notes": "Very lightweight in the browser (animated rectangles + subject mask)."
+    },
+    {
+      "name": "Concentric Halo & Giant Text Behind Head",
+      "start": "00:05.8",
+      "end": "00:06.4",
+      "role": "Middle",
+      "type": "Caption effect (behind person)",
+      "description": "A tight punch-in on the speaker. Concentric dark-red rings glow softly behind their head while one massive, wide-tracked grey-white keyword spans the full frame behind their shoulders. Two short supporting phrases stack cleanly in white on the upper-left and upper-right.",
+      "colors_fonts_textures_sfx": "Black bg (#000000), concentric red halo (#7A0C12), giant muted grey-white sans-serif (#8E8E8E), crisp white supporting text (#FFFFFF). Soft bass hit on punch-in.",
+      "generalization": "100% generalizable for any single high-impact noun or verb.",
+      "talking_head_fit": "Applies a 115%\u2013125% digital punch-in on the user's talking head, using local segmentation to layer the giant text and halo behind them.",
+      "elasticity": "For 1 sentence, hold one giant keyword. For 2 sentences, cross-fade or snap-swap the giant background word on the second clause.",
+      "browser_notes": "Easy in the browser using radial gradients/SVG circles + local body mask."
+    },
+    {
+      "name": "Intimate Handwritten Script Reveal",
+      "start": "00:07.6",
+      "end": "00:10.0",
+      "role": "Middle",
+      "type": "Caption effect",
+      "description": "All bold graphics drop away to pure black. A delicate, white handwritten/cursive script writes on smoothly letter-by-letter across 2\u20133 centered lines, paired with a very slow digital push-in on the speaker.",
+      "colors_fonts_textures_sfx": "Pure black bg (#000000), crisp white cursive/script font (#FFFFFF). Subtle pen-write or soft air whoosh.",
+      "generalization": "The source uses a two-shot with text in the middle; for a single talking-head user, place the speaker slightly to one side (rule of thirds) and let the script write on in the dark negative space beside them.",
+      "talking_head_fit": "User's talking head shifts slightly off-center (or sits lower-center) with a gentle 100% -> 106% slow zoom.",
+      "elasticity": "Naturally elastic\u2014script simply continues writing onto new lines or fades out/in for a second sentence.",
+      "browser_notes": "Simple in the browser using a Google Font script + progressive clip-path/opacity mask."
+    },
+    {
+      "name": "Segmented Box Row & Red Glow Bar",
+      "start": "00:10.4",
+      "end": "00:12.8",
+      "role": "Middle",
+      "type": "Caption effect / Motion graphic",
+      "description": "Speaker is framed on the right against a dark background with a horizontal red gradient glow bar behind them. Setup words pop sequentially into individual thin-bordered dark boxes across the top row (00:10.8\u201300:11.0), followed by a bold red hero word wiping left-to-right (00:11.2\u201300:11.6) and a clean white wrap-up line below (00:11.8\u201300:12.6).",
+      "colors_fonts_textures_sfx": "Black bg (#000000), horizontal red glow bar (#8B0000), white boxed words (#FFFFFF), bold red hero word (#D90429). Light UI tick on each box pop.",
+      "generalization": "100% generalizable for any multi-clause explanation or step-by-step point.",
+      "talking_head_fit": "User's talking head is reframed to the right third (or left third, mirroring the layout) so the left two-thirds hold the 3-tier typography.",
+      "elasticity": "Fits 1 longer sentence or 2 short sentences naturally by mapping clause 1 to the top boxes + red hero word, and clause 2 to the bottom line.",
+      "browser_notes": "100% browser-native (CSS flex boxes + linear gradient glow)."
+    },
+    {
+      "name": "Center PiP Frame with Dual Slide-Out Banners (Accepts B-Roll)",
+      "start": "00:13.0",
+      "end": "00:16.2",
+      "role": "Middle",
+      "type": "B-roll replacement / Frame",
+      "description": "The full-screen background becomes a blurred, black-and-white version of the footage overlaid with a subtle white grid. Dead center sits a sharp, full-color square Picture-in-Picture frame with a thin white border. A solid red banner slides out to the left from behind the square with clause 1 (00:13.2\u201300:13.8), then a matching red banner slides out to the right with clause 2 (00:14.6\u201300:15.0).",
+      "colors_fonts_textures_sfx": "Desaturated B&W blurred bg with low-opacity white grid, crisp 2px white PiP border (#FFFFFF), bright red banners (#C8102E), white sans-serif text (#FFFFFF). Crisp whoosh on each banner slide.",
+      "generalization": "Accepts b-roll inside the center square slot! By default, the center square shows the user's own talking head (auto-cropped to a tight 1:1 face/chest shot) while the background shows the same talking head blurred and desaturated. If the user uploads b-roll (vertical or horizontal), it drops cleanly into the 1:1 center slot using object-fit: cover without breaking the layout.",
+      "talking_head_fit": "Works seamlessly with the user's talking head as the default stand-in, centered and cropped 1:1 around the face.",
+      "elasticity": "Built for 2-part sentences (left banner = part 1, right banner = part 2). For 1 short sentence, only the left banner slides out or the sentence splits evenly across both.",
+      "browser_notes": "Very easy in the browser (CSS filter grayscale + blur on bg layer, 1:1 clipped video on top, z-indexed slide-out banners)."
+    },
+    {
+      "name": "Multi-Tile Clone Grid with Ribbon Captions",
+      "start": "00:16.4",
+      "end": "00:18.6",
+      "role": "Middle / Climax",
+      "type": "Person effect / Caption effect",
+      "description": "A stark white background holds a 3x5 grid of 15 synchronized copies of the speaker's video. The center tile is full-brightness with a red highlight border, while the 14 surrounding tiles are slightly dimmed. Two horizontal red ribbon strips run between the rows displaying spaced-out white all-caps text.",
+      "colors_fonts_textures_sfx": "Stark white bg (#FFFFFF), bright red highlight border and ribbon strips (#C8102E), crisp white uppercase sans-serif (#FFFFFF). Punchy whoosh/impact on entry.",
+      "generalization": "100% generalizable\u2014creates an instant visual pattern-interrupt for any topic.",
+      "talking_head_fit": "Uses the user's own talking head duplicated across all 15 tiles (cropped 1:1 around the face).",
+      "elasticity": "Holds for 1\u20132 sentences; for a second sentence, the text inside the two red ribbon strips swaps cleanly.",
+      "browser_notes": "To keep browser performance silky smooth, render 1 single `<video>` element and draw it 15 times onto an HTML5 `<canvas>` (never mount 15 separate video tags)."
+    },
+    {
+      "name": "Face Focus Loupe Box",
+      "start": "00:18.8",
+      "end": "00:20.0",
+      "role": "Middle / Call to action",
+      "type": "Person effect / Caption effect",
+      "description": "The full-frame talking head is slightly dimmed/softened against a dark background with a thin red horizontal accent line behind them. A sharp, full-brightness square box with a crisp white border sits directly over the speaker's face (like a focus loupe), while stacked 3-line text with a bold red bottom keyword sits on the left.",
+      "colors_fonts_textures_sfx": "Black bg (#000000), thin red accent line (#C8102E), 2px white loupe border (#FFFFFF), white setup text (#FFFFFF), bold red punchline word (#D90429). Subtle click/pop on box lock-in.",
+      "generalization": "100% topic-agnostic; great for landing a key takeaway or CTA.",
+      "talking_head_fit": "Uses local face detection to position the crisp square loupe box directly over the user's face, keeping the surrounding frame slightly darkened.",
+      "elasticity": "Holds steady while the 3-line stacked text on the left updates for 1 or 2 sentences.",
+      "browser_notes": "Very lightweight in the browser (dimmed full-frame video + clipped bright duplicate box positioned via face-detection bounding box)."
+    }
+  ],
+  "skipped_moments": [
+    {
+      "timestamp": "00:03.0 \u2013 00:04.6",
+      "reason": "Curved 3D-style red-and-black spherical grid backdrop behind the speaker's head. While visually cool, a true 3D-warped animated sphere grid is heavier to rebuild cleanly in-browser compared to the flatter concentric halo at 00:05.8, and the top-left stacked caption is a simpler variant of other picks."
+    },
+    {
+      "timestamp": "00:04.8 \u2013 00:05.6",
+      "reason": "Handwritten text inside a thin white-bordered black box. Near-duplicate in font feel to the cleaner, more atmospheric handwritten script reveal at 00:07.6."
+    },
+    {
+      "timestamp": "00:06.6 \u2013 00:07.4",
+      "reason": "'JUST TRUST ME' centered between two speakers. Relies heavily on a two-person podcast composition; the core visual trick (red bar behind subject) is already better captured in Pick #1 (00:00.0) and Pick #6 (00:13.0)."
+    },
+    {
+      "timestamp": "00:20.2 \u2013 00:21.8",
+      "reason": "Massive red 'SUCCESSFUL' behind the speaker's head. Near-duplicate of Pick #3 (00:05.8 'BEGINNING' behind head)\u2014skipped to avoid repeating the same depth-layered giant-text concept."
+    }
+  ],
+  "honest_notes": "The uploaded file (video_1.mp4) is a 3-panel breakdown reel (storyboard top, final 16:9 edit middle, After Effects timeline bottom). Because the analyzed edit occupies the middle third of the vertical frame, micro-details like exact font family names or subtle 1\u20132px feathering on the rotoscope edges are estimated visually rather than inspected at full 1080p resolution. Audio SFX are subtle and blended tightly under the underscore, so exact SFX timings are approximate to the visual hits."
+}

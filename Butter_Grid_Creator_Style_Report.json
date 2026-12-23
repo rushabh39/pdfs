@@ -1,0 +1,201 @@
+{
+  "meta": {
+    "title": "Butter Grid Creator — Style Scout Report",
+    "source_file": "Ayush_Sharma_DfG6rPDNwq5.mp4",
+    "duration_seconds": 29.57,
+    "frame_rate_fps": 30,
+    "aspect_ratio": "4:3 (1440x1080 full frame)",
+    "one_line_description": "A warm, personal creator-vlog style that pairs cozy studio talking-head footage and neon-yellow punch captions with butter-cream graph-paper cards, dark UI callouts, and warm film-burn light leaks."
+  },
+  "whole_video_brief": "This reel feels like a sharp, friendly creator update—intimate, warm, and genuinely conversational rather than overproduced. The speaker sits calmly in a warmly lit home studio on a locked tripod, and the edit leans on contrast and rhythm instead of constant zooms or flashy 3D moves. Most of the talking-head stretches use small, clean neon-yellow bottom-center subtitles that stay completely out of the way, then jolt the viewer awake on big emotional or goal beats by blowing the words up into massive center-screen acid-yellow single-word punches right across the frame. Every time the speaker shifts into proof, examples, or a call to action, the edit cuts hard to a signature butter-cream graph-paper canvas (#FCFFCD) with dark olive text (#586012) and crisp drop-shadow cards—whether it's rapid-fire single words, framed b-roll windows, a dark Instagram analytics grid, or a dark profile card. Warm orange-gold film-burn light leaks act as nostalgic chapter resets between acts, keeping the whole 30-second piece feeling cohesive, human, and effortlessly watchable.",
+  "detail_lists": {
+    "color_palette": [
+      {"role": "Butter-Cream Graph Paper", "hex": "#FCFFCD", "usage": "Signature light background for rapid word flashes, framed b-roll cards, analytics card, and profile CTA"},
+      {"role": "Deep Olive-Moss Ink", "hex": "#586012", "usage": "Bold centered flash words and small bottom captions on the cream graph-paper canvas"},
+      {"role": "Acid-Yellow Captions", "hex": "#E7FF0B", "usage": "Small bottom-center subtitles, flanking hook words, and massive center-screen one-word punch captions"},
+      {"role": "Warm Film-Burn Gold / Orange", "hex": "#FAEA70", "usage": "Light-leak transition flashes (#FAEA70 / #FCEAB1 core with warm coral-orange glow)"},
+      {"role": "Dark UI Card Surface", "hex": "#141517", "usage": "Floating rounded-rectangle analytics and social profile cards over the cream graph paper"},
+      {"role": "Analytics Magenta Accent", "hex": "#C200C0", "usage": "Active activity-grid squares and highlighted stat text inside the dark analytics card"},
+      {"role": "Warm Studio Wall Neutral", "hex": "#AF9E8E", "usage": "Cozy sunlit home-studio backdrop behind the talking head"}
+    ],
+    "caption_look": "Clean modern geometric sans-serif (Inter / Helvetica / Plus Jakarta Sans feel) in vivid acid-yellow (#E7FF0B) over live footage with a subtle soft shadow so it reads cleanly against the speaker's black tee and warm background. At the opening hook (00:00.6), an expressive golden-yellow italic serif ('30 days') pairs with the clean sans-serif. On the cream graph-paper cards, typography switches to crisp bold deep-olive (#586012) sans-serif with zero outline or texture.",
+    "caption_animation": "Three distinct speeds drive the rhythm: 1) Asymmetric flanking pop-ins at the hook (left side, then split left-and-right around the speaker's face, 00:00.2–00:01.4); 2) Quiet, clean hard-cut bottom-center subtitles during conversational storytelling (00:06.2–00:21.0); and 3) Rapid-fire massive single-word center punches popping in on every 0.2s–0.4s beat during high-conviction goal/CTA lines (00:21.2–00:22.4, 00:23.8–00:25.6, 00:28.2–00:29.0) and on the cream graph-paper word flash (00:01.6–00:02.2).",
+    "caption_placement": "Flanking the speaker's shoulders/cheeks in the hook (00:00.2–00:01.4), dead-center over the speaker's chest/face during giant yellow punchlines, neatly anchored at bottom-center during calm storytelling and below floating graph-paper cards, and dead-center inside framed b-roll windows (00:02.4–00:04.0).",
+    "transitions": [
+      {"name": "Warm Film-Burn Light-Leak Flash", "timestamp": "00:00.0–00:00.2, 00:08.0–00:08.4, 00:19.2–00:19.4", "duration": "0.2s–0.4s", "behavior": "Bright warm orange-gold light leak washes over the frame in screen/add blend mode to open the reel and reset chapters cleanly."},
+      {"name": "Hard Beat Cuts to Graph Paper", "timestamp": "00:01.6, 00:06.2, 00:14.8, 00:16.4, 00:27.4, 00:28.2", "duration": "Instant (1 frame)", "behavior": "Crisp hard cuts snapping between the cozy warm talking head and the bright butter-cream graph-paper canvas right on spoken beats."},
+      {"name": "Hard Cut to Black Outro", "timestamp": "00:29.2", "duration": "Instant", "behavior": "Clean abrupt cut to pure black right after the final yellow punch word ('friends.')."}
+    ],
+    "camera_and_talking_head_movement": "Completely steady locked-off tripod medium close-up throughout the talking-head segments—no artificial zooms, shakes, or speed ramps. All kinetic energy comes from caption scale shifts, hard cuts to the graph-paper cards, and warm light-leak flashes.",
+    "effects_on_person": "Minimal and natural: only the warm orange-gold film-burn light-leak washes passing over the speaker at 00:00.0, 00:08.0, and 00:19.2, plus bold acid-yellow single-word overlays sitting directly over his face/chest on emphasis beats.",
+    "motion_graphics": "Butter-cream graph-paper canvas with subtle hairline grid; rapid single-word olive title flashes; framed rounded-rectangle b-roll windows with soft drop shadows and layered fan cards; floating dark-mode rounded-rectangle analytics card with magenta contribution grid; and floating dark-mode social profile CTA card.",
+    "textures_and_backgrounds": "Cozy real-world wooden-shelf studio backdrop with warm practical light; crisp butter-cream graph-paper texture (#FCFFCD with fine faint grid lines) for all graphic breaks; and soft organic warm film-burn light-leak overlays.",
+    "sound_effects_and_music": "An upbeat, warm indie-pop / acoustic-electronic groove runs steadily underneath and ducks cleanly under the speaker's Hinglish voiceover. Subtle organic film-burn/whoosh swells accent the light-leak flashes (00:00.0, 00:08.0, 00:19.2), and light crisp pops/clicks land on the rapid graph-paper word flashes (00:01.6–00:02.2) and showcase cards.",
+    "color_grade": "Warm, inviting natural home-studio grade with balanced skin tones, rich warm wood and curtain tones (#AF9E8E), crisp clean blacks on the speaker's t-shirt, and high-visibility neon-yellow typography—no heavy teal-and-orange or dark vignette."
+  },
+  "five_second_story": [
+    {
+      "range": "00:00.0 – 00:05.0",
+      "summary": "Opens at 00:00.0 with a bright warm orange-cream film-burn flash over the speaker. Clean yellow sans-serif 'For the next' appears on the left beside his shoulder (00:00.2–00:00.4), joined by golden italic serif '30 days' below it (00:00.6–00:00.8). At 00:01.0–00:01.4, split captions flank both sides of his face ('I am / going to' -> 'teach / you...'). At 00:01.6–00:02.2, a hard cut to butter-cream graph paper flashes bold olive single words every 0.2s ('to' -> 'create' -> 'your' -> 'own'). From 00:02.4 to 00:04.0, framed b-roll cards sit centered on the graph paper with light leaks, a yellow sticky note, and bold centered words ('videos' -> 'how' -> 'work' -> 'with' -> 'brands,'), before switching at 00:04.2–00:05.0 to rapid drop-shadow poster/thumbnail showcase cards with small olive captions underneath ('how to create' -> 'aesthetic posters')."
+    },
+    {
+      "range": "00:05.0 – 00:10.0",
+      "summary": "The rapid-fire centered poster and brochure cards continue cycling on the butter-cream graph paper every 0.2s–0.4s ('and thumbnails,' -> 'and...') through 00:06.0. At 00:06.2, a hard cut returns to the locked-off talking head with small, clean acid-yellow bottom-center subtitles ('everything related / to content creation.'). At 00:08.0–00:08.4, a bright warm orange-gold film-burn light leak washes across the frame to open the story section ('Toh dekho yesterday / checking my / Instagram analytics') through 00:10.0."
+    },
+    {
+      "range": "00:10.0 – 00:15.0",
+      "summary": "The locked-off talking head holds steady through 00:10.0–00:14.6 with calm, uncluttered small yellow bottom-center subtitles pacing cleanly across his Hinglish explanation ('and I / found out that / maine upload karna / bahut jyada kam / kar diya hai / apne page ke upar. / Maine last / month mai sirf'). At 00:14.8, a hard cut jumps back to the butter-cream graph paper displaying a centered dark rounded-rectangle Instagram analytics card with a magenta-and-grey contribution grid ('In September, you shared 18 reels and 39 stories') and small olive caption '12 to 13' underneath."
+    },
+    {
+      "range": "00:15.0 – 00:20.0",
+      "summary": "The floating dark analytics card holds cleanly on the butter-cream graph paper through 00:16.2 as the small olive bottom captions advance ('12 to 13' -> 'videos he' -> 'post kri hain'). At 00:16.4, a hard cut returns to the talking head with small yellow bottom-center subtitles ('jisme mai / aap logo ko / kuch sikha raha hu, / other than that / saari brand / videos he hain.'). At 00:19.2–00:19.4, a second bright warm orange-gold film-burn light leak washes across the speaker to pivot into his commitment ('And analytics')."
+    },
+    {
+      "range": "00:20.0 – 00:25.0",
+      "summary": "Small yellow bottom-center subtitles continue through 00:20.0–00:21.0 ('dekhne ke baad / maine socha / ki yrr'). Suddenly at 00:21.2–00:22.4, captions blow up into massive bold acid-yellow single-word punches right across the center of the speaker ('I'll' -> 'to' -> 'get' -> 'consistent' -> 'again.'). At 00:22.6–00:23.6, they drop back down to calm small bottom-center subtitles ('And I am also / setting a goal of'), then explode back into massive center-screen acid-yellow punches at 00:23.8–00:25.0 ('hitting' -> '12k' -> 'followers' -> 'by' -> 'end')."
+    },
+    {
+      "range": "00:25.0 – 00:29.6",
+      "summary": "The giant acid-yellow center punches finish the goal line ('of' -> 'this' -> 'year.') at 00:25.2–00:25.6, then drop back to small yellow bottom-center subtitles for the conversational setup ('Toh agar / aap log / iss journey mai / interested ho toh', 00:25.8–00:27.2). At 00:27.4–00:28.0, a hard cut to the butter-cream graph paper displays a floating dark rounded-rectangle social profile card (avatar, posts/followers/following counts, bio) with olive caption 'follow this page and...' below. At 00:28.2–00:29.0, it snaps back to the talking head with final giant acid-yellow center punches ('share' -> 'it' -> 'with' -> 'friends.') before a hard cut to black at 00:29.2."
+    }
+  ],
+  "sub_templates": [
+    {
+      "id": 1,
+      "name": "Film-Burn Opener + Flanking Split-Side Serif-Mixed Hook",
+      "start_timestamp": "00:00.0",
+      "end_timestamp": "00:01.4",
+      "keyframe_timestamp": "00:00.6",
+      "keyframe_image": "pick_01_flanking_hook.jpg",
+      "role": "hook",
+      "type": "caption effect",
+      "description": "Opens at 00:00.0 with a 0.2s warm orange-cream film-burn light-leak flash over the speaker. From 00:00.2 to 00:00.8, small bright-yellow sans-serif text ('For the next') appears neatly on the left side beside the speaker's shoulder, followed by a larger golden-yellow italic serif accent ('30 days') tucked beneath it. At 00:01.0–00:01.4, words split symmetrically to flank both left and right sides of the speaker's face ('I am' left / 'going to' right -> 'teach' left / 'you...' right).",
+      "colors_fonts_textures_sfx": "Vivid acid-yellow (#E7FF0B) clean sans-serif paired with warm golden italic serif, warm orange-gold light-leak flash (#FAEA70), subtle drop shadow for legibility. Soft organic film-burn whoosh at 00:00.0.",
+      "reel_specific_and_generalization": "Completely topic-agnostic—works for any talking-head promise, challenge, or hook across education, fitness, healthcare, or business.",
+      "talking_head_fit": "Built around a centered talking head: local face detection anchors the left and right flanking text columns cleanly into the open space beside the speaker's ears/shoulders so nothing covers their face.",
+      "elasticity": "Covers 1 hook sentence naturally, or stretches to 2 short sentences by alternating 2–3 flanking word pairs cleanly on the beat.",
+      "browser_complexity": "100% browser-native CSS/Canvas screen-blend warm gradient flash + face-anchored left/right typography."
+    },
+    {
+      "id": 2,
+      "name": "Cream Graph-Paper Rapid Single-Word Title Flash",
+      "start_timestamp": "00:01.6",
+      "end_timestamp": "00:02.2",
+      "keyframe_timestamp": "00:01.8",
+      "keyframe_image": "pick_02_graph_flash.jpg",
+      "role": "hook",
+      "type": "full-screen motion graphic",
+      "description": "Hard cut at 00:01.6 to a full-screen butter-cream graph-paper canvas (#FCFFCD with subtle hairline grid lines). Crisp bold deep-olive (#586012) single words flash dead-center on every 0.2s beat ('to' -> 'create' -> 'your' -> 'own') with zero slide or fade, injecting a sharp tactile rhythm break right after the opening hook.",
+      "colors_fonts_textures_sfx": "Butter-cream graph-paper background (#FCFFCD with soft #E5E9B5 grid), bold deep-olive geometric sans-serif (#586012), matte paper feel. Light crisp pop/tick on each word flash.",
+      "reel_specific_and_generalization": "Zero topic-specific elements—works universally as a fast rhythmic bridge or emphasis beat in any niche.",
+      "talking_head_fit": "Full-screen graphic break with no person on screen; provides crisp visual contrast against warm studio footage.",
+      "elasticity": "Infinitely elastic—splits 1 or 2 short sentences into 3 to 8 single-word beats synced directly to Whisper word timestamps.",
+      "browser_complexity": "Trivial HTML/CSS repeating linear-gradient graph paper + centered word cuts."
+    },
+    {
+      "id": 3,
+      "name": "Graph-Paper Framed B-Roll Card with Center Overlay Word (B-Roll Slot)",
+      "start_timestamp": "00:03.0",
+      "end_timestamp": "00:04.0",
+      "keyframe_timestamp": "00:03.6",
+      "keyframe_image": "pick_03_broll_card.jpg",
+      "role": "middle",
+      "type": "b-roll replacement",
+      "description": "Centered rectangular media window (~55% width) floating on the butter-cream graph-paper canvas (#FCFFCD) with crisp edges and subtle layered side cards fanning slightly behind it at 00:03.6–00:04.0. Bold white/pale-blue sans-serif keywords ('how' -> 'work' -> 'with' -> 'brands,') flash cleanly dead-center over the framed footage on every 0.2s–0.4s beat.",
+      "colors_fonts_textures_sfx": "Butter-cream graph-paper surround (#FCFFCD), dark crisp media frame with soft drop shadow, bold clean white/ice-blue centered sans-serif. Subtle rhythmic pops as keywords change.",
+      "reel_specific_and_generalization": "The commercial beverage/chocolate clips are brand-shoot specific; treat the central window as a universal swappable media slot that defaults to the user's own talking head (or accepts any uploaded b-roll clip) while keeping the graph-paper mat and centered kinetic keyword intact.",
+      "talking_head_fit": "Works great with the user's talking head centered inside the framed card—instantly turns plain footage into a curated scrapbook/editorial cutaway.",
+      "elasticity": "Holds cleanly across 1 or 2 sentences by cycling 3 to 6 bold centered keywords on the beat over the continuous framed clip.",
+      "browser_complexity": "100% browser-native HTML/CSS centered video container with drop-shadow over CSS graph-paper background.",
+      "broll_slot_details": {
+        "slot_framing": "Centered rectangular card (~55–60% frame width, subtle drop shadow) matted cleanly on the butter-cream graph-paper canvas.",
+        "caption_and_effect_wrap": "Bold single-word keywords sit dead-center inside the media window with a subtle dark scrim so text stays legible over any footage; graph-paper margin frames all four sides.",
+        "talking_head_standin": "Yes—center-crop the user's talking head chest-up inside the rectangular window (optionally nudging the centered keyword slightly below chin level when a face is detected so it doesn't cover their eyes).",
+        "clip_aspect_compatibility": "Works cleanly with both horizontal and vertical clips via object-fit cover inside the framed card without disturbing the graph-paper mat."
+      }
+    },
+    {
+      "id": 4,
+      "name": "Warm Orange-Gold Film-Burn Light-Leak Transition",
+      "start_timestamp": "00:08.0",
+      "end_timestamp": "00:08.4",
+      "keyframe_timestamp": "00:08.0",
+      "keyframe_image": "pick_04_film_burn.jpg",
+      "role": "middle",
+      "type": "transition",
+      "description": "A fast 0.4s organic warm orange-gold light leak (#FAEA70 / #FCEAB1 core with fiery coral-orange edges) swells across the talking-head frame in additive/screen blend mode, peaking at 00:08.0 and clearing cleanly by 00:08.4 to signal a fresh story beat or chapter shift without leaving the speaker.",
+      "colors_fonts_textures_sfx": "Warm glowing gold (#FAEA70), cream highlight (#FCEAB1), and soft coral-orange light-leak edges blended over live footage. Paired with a short soft whoosh/film-burn swell.",
+      "reel_specific_and_generalization": "100% universal transition that adds warmth and tactile analog polish between talking-head chapters on any topic.",
+      "talking_head_fit": "Passes directly over the user's talking-head cut point, hiding jump cuts smoothly while keeping the speaker's rhythm natural.",
+      "elasticity": "Fixed 0.3s–0.4s transition burst that bridges any 1-sentence or 2-sentence boundary cleanly.",
+      "browser_complexity": "100% browser-native using a lightweight radial-gradient Canvas/CSS overlay animated with mix-blend-mode screen/lighten (or a tiny pre-bundled light-leak WebM/canvas sprite)."
+    },
+    {
+      "id": 5,
+      "name": "Floating Dark Stat / Activity Card on Cream Graph Paper",
+      "start_timestamp": "00:14.8",
+      "end_timestamp": "00:16.2",
+      "keyframe_timestamp": "00:15.0",
+      "keyframe_image": "pick_05_stat_card.jpg",
+      "role": "middle",
+      "type": "full-screen motion graphic",
+      "description": "Hard cut at 00:14.8 to the butter-cream graph-paper canvas (#FCFFCD) with a sleek dark charcoal rounded-rectangle card (#141517, soft drop shadow) centered in frame. Inside the card sits a stylized 7-column activity/contribution square grid highlighted in vivid magenta (#C200C0) and muted grey above a crisp two-line white-and-magenta stat summary, while small olive-green captions ('12 to 13' -> 'videos he' -> 'post kri hain') sit cleanly at bottom-center through 00:16.2.",
+      "colors_fonts_textures_sfx": "Butter-cream graph paper (#FCFFCD), dark charcoal card (#141517) with soft elevation shadow, crisp white text (#FFFFFF), vivid magenta highlight squares and metric (#C200C0), deep olive bottom captions (#586012).",
+      "reel_specific_and_generalization": "The Instagram '18 reels / 39 stories' screenshot is specific to a social creator; generalize into a clean browser-rendered dark metric card with a parametric activity-dot/bar grid and bold highlighted stat number usable for consistency streaks, workout logs, revenue counts, or patient milestones.",
+      "talking_head_fit": "Full-screen proof/data break with no person visible; gives the viewer concrete visual evidence mid-story.",
+      "elasticity": "Holds cleanly across 1 or 2 explanatory sentences while the small olive bottom-center captions advance smoothly on each spoken beat.",
+      "browser_complexity": "100% browser-native HTML/CSS rounded card + CSS grid of colored activity squares."
+    },
+    {
+      "id": 6,
+      "name": "Giant Center-Screen Acid-Yellow One-Word Punch Captions",
+      "start_timestamp": "00:21.2",
+      "end_timestamp": "00:22.4",
+      "keyframe_timestamp": "00:22.2",
+      "keyframe_image": "pick_06_yellow_punch.jpg",
+      "role": "middle",
+      "type": "caption effect",
+      "description": "Abruptly shifts from small calm bottom subtitles to massive, bold acid-yellow (#E7FF0B) single words popping dead-center right across the speaker's face/chest on every 0.2s–0.4s beat ('I'll' -> 'to' -> 'get' -> 'consistent' -> 'again.'). Zero box or outline—sheer scale and high-contrast neon yellow create an unmistakable conviction spike.",
+      "colors_fonts_textures_sfx": "Vivid acid-yellow (#E7FF0B) heavy bold geometric sans-serif with subtle drop shadow directly over live talking-head footage.",
+      "reel_specific_and_generalization": "100% universal emphasis pattern—ideal for goals, promises, bold numbers, or closing CTAs in any talking-head video.",
+      "talking_head_fit": "Overlays directly across the center of the user's talking head for maximum energy contrast against quieter subtitle stretches.",
+      "elasticity": "Automatically matches 1 short punchy sentence (3–7 words) or stretches to 2 rapid sentences by popping one bold word per Whisper timestamp.",
+      "browser_complexity": "Trivial HTML/CSS/Canvas single-word text layer."
+    },
+    {
+      "id": 7,
+      "name": "Floating Dark Profile CTA Card on Cream Graph Paper",
+      "start_timestamp": "00:27.4",
+      "end_timestamp": "00:28.0",
+      "keyframe_timestamp": "00:27.6",
+      "keyframe_image": "pick_07_profile_cta.jpg",
+      "role": "call to action",
+      "type": "full-screen motion graphic",
+      "description": "Hard cut at 00:27.4 to the butter-cream graph-paper canvas (#FCFFCD) showcasing a centered dark charcoal rounded-rectangle social profile card (#141517, soft drop shadow) with circular avatar, display name, 3-column stat row (posts / followers / following), short two-line bio, and highlighted link, paired with a small olive-green CTA caption ('follow this page and...') at bottom-center through 00:28.0.",
+      "colors_fonts_textures_sfx": "Butter-cream graph paper (#FCFFCD), dark charcoal card (#141517) with soft drop shadow, crisp white profile typography (#FFFFFF), soft lavender-blue link accent, deep olive bottom caption (#586012).",
+      "reel_specific_and_generalization": "Replace the specific creator's Instagram screenshot with a clean parameterized dark profile card populated from the user's own channel name, handle, optional avatar (or clean monogram circle), and bio line—works for any creator, founder, or brand CTA.",
+      "talking_head_fit": "Full-screen branded CTA card with no live talking head; cleanly bridges the final call to action.",
+      "elasticity": "Holds comfortably for 1–2 seconds (1 CTA sentence) while the bottom olive caption tracks the spoken CTA.",
+      "browser_complexity": "Trivial HTML/CSS rounded card layout."
+    }
+  ],
+  "skipped_moments": [
+    {
+      "moment": "Rapid-fire poster, thumbnail & brochure showcase cards (00:04.2–00:06.0) & sticky-note intro card (00:02.4–00:02.8)",
+      "reason": "Relies on 8+ curated personal graphic-design portfolio images and a creator-specific 'My name is Ayush Sharma' sticky note that raw talking-head uploads do not provide; the reusable graph-paper framed slot is already captured cleanly in Pick #3."
+    },
+    {
+      "moment": "Standard calm bottom-center yellow subtitles (00:06.2–00:14.6, 00:16.4–00:21.0, 00:22.6–00:23.6, 00:25.8–00:27.2)",
+      "reason": "Baseline default subtitle styling for the whole style rather than a distinct standalone sub-template moment."
+    },
+    {
+      "moment": "Repeated film-burn flash (00:19.2–00:19.4) & repeated giant yellow punch stretches (00:23.8–00:25.6, 00:28.2–00:29.0)",
+      "reason": "Direct repeats of Picks #4 and #6—already represented by their cleanest instances."
+    }
+  ],
+  "honest_notes": [
+    "The uploaded video is rendered in 4:3 landscape/square-ish aspect ratio (1440x1080) rather than standard 9:16 vertical; all 7 sub-templates adapt seamlessly to 9:16 vertical by keeping the floating graph-paper cards at ~82% frame width and anchoring flanking hook captions closer to the speaker's shoulders.",
+    "Exact commercial font family names cannot be verified from flattened video pixels; the clean sans-serif closely matches Inter or Plus Jakarta Sans, and the '30 days' italic serif at 00:00.6 resembles Playfair Display or Instrument Serif.",
+    "Individual SFX stem names cannot be isolated from the mixed stereo AAC track; audio cues reflect audible film-burn swells and subtle card pops matched to the 0.2s frame inspection."
+  ]
+}

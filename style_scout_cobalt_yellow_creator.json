@@ -1,0 +1,150 @@
+{
+  "meta": {
+    "title": "Cobalt Blue & Neon Yellow Editorial Creator Style",
+    "source_name": "video_1.mp4",
+    "duration_seconds": 31.63,
+    "aspect_ratio": "4:3",
+    "one_line_style": "Punchy, minimalist Hinglish/English creator style built on a high-contrast cobalt-blue and neon-yellow palette, crisp flanking captions, stacked b-roll collages, behind-head giant words, and warm film-burn flashes."
+  },
+  "whole_video_brief": "This edit is a super clean, confident personal-brand talking-head style that gets huge visual mileage out of just two signature colors: deep cobalt blue and electric neon yellow. Instead of cluttering the screen with icons or bouncing emojis, it lets crisp typography and smart rhythm do the heavy lifting. The speaker stays locked in a warm, natural bedroom/desk setup while the edit breaks up the talking head with sudden, punchy pattern interrupts\u2014flanking left-and-right captions, full-screen cobalt-blue word cards, stacked rounded-rectangle b-roll collages with text pinned to the four corners, massive yellow words tucked behind the speaker's head, and brief warm analog film-burn flashes that reset viewer attention right on key sentence turns.",
+  "detail_lists": {
+    "color_palette": {
+      "cobalt_blue_backdrop": "#000B7A / #00108C (full-screen kinetic text cards and stacked b-roll collage background)",
+      "neon_yellow_primary": "#F5F500 / #F2EA00 (all captions, corner labels, giant behind-head text, and hero words)",
+      "film_burn_flash": "#FFE84D -> #FF7A33 (warm yellow-to-orange analog light-leak transition flashes)",
+      "natural_room_grade": "Warm neutral bedroom/studio tones with soft daylight from the side"
+    },
+    "caption_look": "One consistent, ultra-clean bold geometric sans-serif (Helvetica Neue Bold / Inter Bold / Neue Haas Grotesk feel) with tight letter-spacing in bright neon yellow (#F5F500) and a very subtle dark drop shadow when sitting over live footage. No outlines, no colored background boxes, no emojis.",
+    "caption_animation": "Snappy hard-pop word and phrase reveals synced tightly to speech cadence\u2014no bouncy springs, waves, glitches, or cursors. Words either stack line-by-line on the left/right of the speaker, punch in one-by-one dead center on cobalt blue, populate the four outer corners sequentially, or snap in massive behind the speaker's head.",
+    "caption_placement": "Four deliberate zones: (1) left-and-right flanking negative space around the speaker's shoulders (00:00.0\u201300:01.6, 00:05.0\u201300:06.2); (2) centered on a solid cobalt-blue full-screen card (00:01.6\u201300:02.4, 00:22.4\u201300:23.2); (3) pinned to the four outer corners around stacked b-roll cards (00:03.4\u201300:05.0); (4) massive behind the top of the speaker's head (00:09.6\u201300:10.9); and (5) clean lower-center subtitles for standard talking-head stretches.",
+    "transitions": "Mostly crisp hard cuts on sentence beats, punctuated by two warm analog film-burn light-leak flashes (yellow-white flash at 00:16.4\u201300:16.8 and warm orange-red flash at 00:27.4\u201300:27.8) plus a subtle bright flash on the 00:09.6 behind-head text entry.",
+    "camera_movement": "Locked-off static tripod shot throughout the talking-head segments\u2014zero shaky handheld drift or aggressive digital zooms. The visual energy comes from the cuts, b-roll collages, and typography shifts rather than camera motion.",
+    "effects_on_person": "Clean local subject rotoscoping/segmentation at 00:09.6\u201300:10.9 so massive neon-yellow words sit seamlessly behind the top of the speaker's head and hair.",
+    "motion_graphics": "Full-screen solid cobalt-blue kinetic text cards; stacked multi-orientation rounded-rectangle b-roll collage frames (landscape + portrait + landscape) over cobalt blue with corner-pinned labels; warm analog film-burn flash overlays.",
+    "textures_and_backgrounds": "Natural indoor desk/room background for the talking head; flat, clean solid cobalt blue (#000B7A) with zero grain for the graphic cards; soft analog light-leak bloom on the flash transitions.",
+    "sound_effects_and_music": "Upbeat, modern chill-hip-hop/electronic beat playing softly underneath and ducked cleanly under the voice. Subtle crisp whooshes/pops on the b-roll card stacks and soft analog flash hits on the film-burn transitions.",
+    "color_grade": "Clean, slightly warm natural indoor grade with balanced contrast and rich darks on the speaker's charcoal shirt so the neon-yellow captions pop effortlessly."
+  },
+  "five_second_story": [
+    {
+      "range": "00:00.0 \u2013 00:05.0",
+      "description": "Opens on the speaker in a warm, locked-off desk shot. Neon-yellow 'If you want / to start' stacks on the left (00:00.0\u201300:00.8), then 'content / creation' pops on the right (00:01.0\u201300:01.6). At 00:01.6, a hard cut hits a solid cobalt-blue screen flashing 'and' (00:01.6), 'are' (00:01.8), and 'confused' (00:02.0\u201300:02.2) dead center. At 00:02.4, it cuts back to the speaker with 'that which niche / to select' stacking on the left (00:02.4\u201300:03.2). At 00:03.4, a hard cut launches a cobalt-blue b-roll collage: 'then' (top-left, 00:03.4) and 'start' (top-right, 00:03.6) frame a wide rounded city clip; at 00:03.8, a vertical hiking clip stacks on top with 'documenting' (bottom-left); at 00:04.4, a horizontal aquarium clip layers over the center with 'your' (bottom-right), and bold yellow 'LIFE.' punches dead center at 00:04.8."
+    },
+    {
+      "range": "00:05.0 \u2013 00:10.0",
+      "description": "At 00:05.0, hard cut back to the speaker ('Apni life' on the left, then 'ko document' on the right at 00:06.0). From 00:06.5 to 00:09.4, captions settle into clean lower-center yellow subtitles ('karna sabse best / or sabse fast growing / niche hai / aaj ke time pe.'). At 00:09.6, a bright warm flash hits as giant neon-yellow 'Document' pops in behind the top of the speaker's head."
+    },
+    {
+      "range": "00:10.0 \u2013 00:15.0",
+      "description": "The massive behind-head yellow words punch rapidly one by one: 'Document' (00:09.6\u201300:10.0), 'karne' (00:10.2), 'se' (00:10.4), 'matlab' (00:10.6), 'yeh' (00:10.8). At 00:11.0, captions return to clean lower-center subtitles ('ki first video ke andar / apne aap ko'). At 00:12.5, a hard cut shows hands opening a black 'IDEAS' notebook and flipping pages with center yellow subtitles ('kuch target doh / or let's say ki / 30 days ke andar', 00:12.5\u201300:14.8)."
+    },
+    {
+      "range": "00:15.0 \u2013 00:20.0",
+      "description": "At 00:15.0, hard cut back to the speaker with lower-center yellow subtitles ('uss target ko / achieve karne ka'). At 00:16.4\u201300:16.8, a bright yellow-warm film-burn flash transitions into the next beat, continuing with clean lower-center subtitles ('audience ko bhi / aapko follow karne ka / or daily aapko / aapko dekhne aane ka / ek reason milega.')."
+    },
+    {
+      "range": "00:20.0 \u2013 00:25.0",
+      "description": "At 00:21.0, hard cut to a second cobalt-blue stacked b-roll collage: a wide street shot ('and slowly' bottom-center) followed at 00:21.5 by a vertical POV walking clip stacked on top ('un logon ko bhi / aapki journey mai'). At 00:22.5\u201300:23.2, a hard cut hits the solid cobalt-blue text card flashing 'aane' and 'lagega.' dead center. At 00:23.5, hard cut back to the speaker with lower-center subtitles ('Kyoki vo log bhi / dekhna chahte hain')."
+    },
+    {
+      "range": "00:25.0 \u2013 00:31.6",
+      "description": "The speaker continues with clean lower-center yellow subtitles ('ki aap / 0 se kitna jyada / progress kar paate ho.'). At 00:27.4\u201300:27.8, a warm orange-red film-burn flash transitions into the closing CTA beat, holding steady on the speaker with lower-center subtitles ('give your audience / and yourself / a strong reason / to start / keep on making.') cleanly through 00:31.6."
+    }
+  ],
+  "sub_templates": [
+    {
+      "name": "Left-Right Split Flanking Captions",
+      "screenshot": null,
+      "screenshot_timestamp": "00:01.4",
+      "start": "00:00.0",
+      "end": "00:01.6",
+      "role": "Hook / Middle",
+      "type": "Caption effect",
+      "description": "Clean bold neon-yellow sans-serif words stack 2 lines on the left side of the speaker's shoulder (00:00.0\u201300:00.8), then jump to the right side of the speaker for the second half of the phrase (00:01.0\u201300:01.6), keeping the face completely clear and creating a natural left-to-right eye scan.",
+      "colors_fonts_textures_sfx": "Neon yellow bold geometric sans-serif (#F5F500) with subtle soft dark drop shadow. No background box. Clean speech-synced rhythm.",
+      "generalization": "100% topic-agnostic\u2014works for any opening hook or two-part statement in any niche.",
+      "talking_head_fit": "Speaker stays centered; local face/body detection places the left and right text blocks cleanly in the open negative space beside the shoulders.",
+      "elasticity": "Fits 1 sentence (split clause 1 left, clause 2 right) or 2 short sentences (sentence 1 left, sentence 2 right).",
+      "browser_notes": "Trivial in-browser (two absolute-positioned CSS/Canvas text blocks flanking the detected face bounding box)."
+    },
+    {
+      "name": "Cobalt-Blue Full-Screen Word-by-Word Kinetic Card",
+      "screenshot": null,
+      "screenshot_timestamp": "00:02.0",
+      "start": "00:01.6",
+      "end": "00:02.4",
+      "role": "Hook / Middle",
+      "type": "Full-screen motion graphic",
+      "description": "A sharp hard cut replaces the talking head with a solid deep cobalt-blue canvas. Bold neon-yellow words punch in one word at a time dead center ('and' at 00:01.6 -> 'are' at 00:01.8 -> 'confused' at 00:02.0\u201300:02.2), creating an instant visual reset before cutting back to the speaker.",
+      "colors_fonts_textures_sfx": "Solid cobalt blue bg (#000B7A), bold neon yellow sans-serif (#F5F500), tight tracking. Optional subtle soft pop on each word.",
+      "generalization": "100% generalizable pattern-interrupt for emphasizing any 2\u20134 word pivot phrase.",
+      "talking_head_fit": "Full-screen graphic cutaway (no talking head shown), acting as a crisp visual bridge between two talking-head beats.",
+      "elasticity": "Naturally elastic\u2014simply cycles one word at a time for however many words are in the assigned clause (typically 0.8s\u20132.0s).",
+      "browser_notes": "Trivial in-browser (solid color canvas + centered text synced to Whisper word timestamps)."
+    },
+    {
+      "name": "Cobalt-Blue Corner-Text & Stacked B-Roll Collage (Accepts B-Roll)",
+      "screenshot": null,
+      "screenshot_timestamp": "00:04.8",
+      "start": "00:03.4",
+      "end": "00:05.0",
+      "role": "Hook / Middle",
+      "type": "B-roll replacement / Frame",
+      "description": "Hard cut to a solid cobalt-blue background. Four neon-yellow words pop sequentially into the four outer corners (top-left 00:03.4, top-right 00:03.6, bottom-left 00:03.8, bottom-right 00:04.4). In the center, three rounded-rectangle media cards stack on top of each other: a wide horizontal card first (00:03.4), a tall vertical card layering over it (00:03.8), and a centered horizontal close-up card on top (00:04.4), capped by a giant bold yellow hero word ('LIFE.') punching dead center at 00:04.8.",
+      "colors_fonts_textures_sfx": "Solid cobalt blue bg (#000B7A), neon yellow corner text and giant center hero word (#F5F500), ~20px rounded corners on the stacked media cards. Crisp subtle pop/whoosh as each card layers on.",
+      "generalization": "Accepts b-roll in the stacked center slots! If the user uploads 1\u20133 b-roll clips (vertical or horizontal\u2014each slot uses object-fit: cover), they drop cleanly into the layered rounded frames. If no b-roll is uploaded, the default stand-in uses the user's own talking head with staggered crops/zooms (wide shot -> tight vertical face crop -> close-up) so the layered collage look still works out of the box.",
+      "talking_head_fit": "Talking head works seamlessly as the default stand-in across the stacked frames (or inside the top card) without breaking the corner-text layout.",
+      "elasticity": "Works for 1 punchy sentence (4 corner words + 1 hero center word) or stretches across 2 sentences by swapping the corner words as each new card stacks.",
+      "browser_notes": "Very lightweight in-browser (solid blue canvas + 3 rounded-rect clipped video layers + 4 corner CSS text nodes + centered hero word)."
+    },
+    {
+      "name": "Massive Behind-Head Kinetic Yellow Words",
+      "screenshot": null,
+      "screenshot_timestamp": "00:09.8",
+      "start": "00:09.6",
+      "end": "00:10.9",
+      "role": "Middle",
+      "type": "Caption effect (behind person)",
+      "description": "Opens with a subtle bright warm flash (00:09.6) as oversized, tight-tracked neon-yellow words punch in one-by-one behind the top of the speaker's head ('Document' 00:09.6 -> 'karne' 00:10.2 -> 'se' 00:10.4 -> 'matlab' 00:10.6 -> 'yeh' 00:10.8). The speaker's hair and forehead cleanly overlap the bottom of each word for instant 3D depth.",
+      "colors_fonts_textures_sfx": "Oversized bold neon yellow sans-serif (#F5F500) with tight letter-spacing; brief warm flash overlay at 00:09.6. Subtle crisp hit on entry.",
+      "generalization": "100% topic-agnostic\u2014great for emphasizing a key definition, transition phrase, or bold claim in any video.",
+      "talking_head_fit": "Uses local head/body segmentation so the user's head sits cleanly in front of the massive top-aligned word.",
+      "elasticity": "Naturally elastic\u2014cycles one giant word per spoken word for 1 sentence (or up to 2 short sentences).",
+      "browser_notes": "Easy in-browser (local person segmentation mask + large top-aligned text synced to Whisper word timestamps)."
+    },
+    {
+      "name": "Warm Analog Film-Burn Flash Transition",
+      "screenshot": null,
+      "screenshot_timestamp": "00:16.5",
+      "start": "00:16.4",
+      "end": "00:16.8",
+      "role": "Middle / Call to action",
+      "type": "Transition",
+      "description": "A snappy 0.4-second warm yellow-to-orange analog film-burn light-leak flash washes across the frame (peaking at 00:16.5\u201300:16.6) to bridge two talking-head sentences cleanly without feeling jarring.",
+      "colors_fonts_textures_sfx": "Warm yellow-gold (#FFE84D) to soft orange-red (#FF7A33) additive light-leak bloom. Soft warm whoosh/flash SFX.",
+      "generalization": "100% topic-agnostic transition that works between any two talking-head beats or right before a CTA.",
+      "talking_head_fit": "Overlays directly across the cut between talking-head segments without cropping or moving the speaker.",
+      "elasticity": "Fixed 0.3s\u20130.5s transition bridge between sentences.",
+      "browser_notes": "Trivial in-browser using a lightweight CSS/Canvas radial gradient with mix-blend-mode: screen (or a tiny pre-rendered looping light-leak overlay)."
+    }
+  ],
+  "skipped_moments": [
+    {
+      "timestamp": "00:12.5 \u2013 00:14.8",
+      "reason": "Full-screen close-up b-roll of hands flipping through a black 'IDEAS' notebook. Skipped because it is raw, unframed topic-specific b-roll with no reusable graphic frame or effect around it."
+    },
+    {
+      "timestamp": "00:21.0 \u2013 00:23.2",
+      "reason": "Second cobalt-blue stacked b-roll collage followed by a solid cobalt-blue text card ('aane' / 'lagega.'). Skipped as a direct repeat of Pick #2 (00:01.6\u201300:02.4) and Pick #3 (00:03.4\u201300:05.0)."
+    },
+    {
+      "timestamp": "00:27.4 \u2013 00:27.8",
+      "reason": "Second warm orange-red film-burn flash transition. Skipped as a near-duplicate of Pick #5 (00:16.4\u201300:16.8)."
+    },
+    {
+      "timestamp": "00:06.5 \u2013 00:09.4, 00:17.0 \u2013 00:20.8, 00:23.5 \u2013 00:31.6",
+      "reason": "Standard static lower-center yellow subtitles over locked-off talking head. Good baseline pacing for the style, but not distinct enough to list as a separate special sub-template."
+    }
+  ],
+  "honest_notes": "Because the talking-head audio and upbeat background beat are mixed together in a single track, subtle UI pop/whoosh timings on the stacked b-roll cards are estimated visually alongside the audio rhythm. All visual timestamps, colors, and layouts were verified directly from the 0.2s\u20130.5s extracted frames."
+}

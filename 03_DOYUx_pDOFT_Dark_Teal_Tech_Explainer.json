@@ -1,0 +1,257 @@
+{
+  "metadata": {
+    "title": "High-Contrast Dark-Teal SaaS Explainer",
+    "source_name": "Imran_Editor_DOYUx_pDOFT.mp4",
+    "duration": "20.23s",
+    "duration_seconds": 20.23,
+    "aspect_ratio": "9:16 (1080x1920 showcase; edited reel inset ~9:16)",
+    "one_line_description": "A sharp, high-contrast tech explainer that flips from a stark white hook card into moody dark-teal talking-head footage layered with pricing-card slashes, a top dashboard drawer, and frosted glass feature cards."
+  },
+  "whole_video_brief": "This edit has real punch. It hooks you with a crisp, minimalist white card that frames the speaker inside a neat vertical box—almost like a magazine cutout—before slamming straight into a rich, moody dark talking-head grade with a subtle cyan-teal glow on the wall behind him. From there, it never lets the frame sit still for more than three seconds: stacked bold headlines with icon rows, dark pricing cards getting sliced by a red diagonal line, a white dashboard sliding down into the top third of the screen, and a silky teal light-sweep blur that brings up three frosted-glass feature cards right over the speaker. It feels expensive, tech-native, and built for retention without ever feeling chaotic.",
+  "detail_lists": {
+    "color_palette": [
+      {
+        "role": "Hook Canvas",
+        "name": "Stark Pure White",
+        "hex": "#F8F7F8"
+      },
+      {
+        "role": "Dark Talking-Head Base",
+        "name": "Deep Obsidian",
+        "hex": "#131210"
+      },
+      {
+        "role": "Primary Tech Accent",
+        "name": "Mint / Cyan Teal",
+        "hex": "#2DD4BF"
+      },
+      {
+        "role": "Alert / Slash Accent",
+        "name": "Sharp Crimson Red",
+        "hex": "#E53935"
+      },
+      {
+        "role": "Primary Caption Text",
+        "name": "Crisp White",
+        "hex": "#F7F7F7"
+      },
+      {
+        "role": "Secondary UI Card",
+        "name": "Frosted Charcoal",
+        "hex": "#242424"
+      }
+    ],
+    "caption_look": "Two clear looks: bold condensed/heavy all-caps sans-serif for hero overlay statements ('STOP PAYING FOR 20 AI SUBSCRIPTIONS.') in stark white (#F7F7F7), and clean medium-weight white sans-serif captions on the talking head where key focus words highlight in bright mint-teal (#2DD4BF).",
+    "caption_animation": "Hero headlines pop in line-by-line with tight spring easing; standard captions swap cleanly on the beat with single-word teal color highlights; frosted feature-card titles fade and scale gently upward.",
+    "caption_placement": "Centered over the lower chest on talking-head shots (sitting cleanly above the dark t-shirt for maximum contrast); centered over the blurred speaker during the frosted-card sequence; top-anchored headline above the inset video box in the opening hook.",
+    "transitions": [
+      {
+        "type": "Hard Punch Cut (White to Dark)",
+        "behavior": "Instant high-contrast cut from stark white graphic card directly to moody dark talking head.",
+        "duration": "Instant",
+        "timestamps": "00:03.4"
+      },
+      {
+        "type": "Icon Fly-Up Wipe",
+        "behavior": "A glowing center icon scales up rapidly and shoots upward off the top edge of the frame to bridge into the next beat.",
+        "duration": "~0.5s",
+        "timestamps": "00:09.8–00:10.4"
+      },
+      {
+        "type": "Top-Edge Slide Drawer",
+        "behavior": "A horizontal white dashboard panel slides smoothly down from the top edge over the upper 30% of the frame.",
+        "duration": "~0.3s",
+        "timestamps": "00:10.8"
+      },
+      {
+        "type": "Teal Light-Sweep Blur",
+        "behavior": "A vertical glowing teal light leak sweeps across while the talking head blurs and darkens behind floating UI cards (and sweeps again to clear).",
+        "duration": "~0.4s",
+        "timestamps": "00:14.4, 00:17.8"
+      }
+    ],
+    "camera_and_talking_head": "Subtle punch-in at 00:03.4 to emphasize 'STOP', followed by steady, well-framed chest-up talking-head shots with gentle scale drifts. When the top dashboard drawer slides in at 00:10.8, the speaker stays comfortably centered below it.",
+    "effects_on_person": "Full-frame dark background blur + dimming behind frosted glass cards (00:14.4–00:17.8), plus subtle cyan-teal rim lighting/light-leak sweeps washing across the speaker's shoulders.",
+    "motion_graphics": "White inset video card with tiny footer blurb; 4-column monochrome icon row; 3-card dark pricing table sliced by an animated red diagonal stroke; top-docked scrolling/static dashboard strip; 3 sequential translucent glass feature cards; and a minimal dark 'Read Caption!' CTA pill.",
+    "textures_and_backgrounds": "Stark clean white (#F8F7F8) for the hook, shifting to a dark moody studio vignette (#131210) with soft teal-cyan ambient glow.",
+    "sound_effects": {
+      "sfx_list": [
+        {
+          "sfx": "Light pop / click",
+          "timestamp": "00:00.4",
+          "visual_match": "Headline and inset frame locking in"
+        },
+        {
+          "sfx": "Deep punch hit",
+          "timestamp": "00:03.4",
+          "visual_match": "Hard cut from white card to dark talking head ('STOP')"
+        },
+        {
+          "sfx": "Staggered UI pops (x4)",
+          "timestamp": "00:04.2–00:05.6",
+          "visual_match": "Four subscription icons popping in row"
+        },
+        {
+          "sfx": "Sharp slash / swipe SFX",
+          "timestamp": "00:07.0",
+          "visual_match": "Red diagonal line slashing through pricing cards"
+        },
+        {
+          "sfx": "Whoosh up",
+          "timestamp": "00:09.8",
+          "visual_match": "Glowing icon flying upward off screen"
+        },
+        {
+          "sfx": "Airy teal sweep",
+          "timestamp": "00:14.4 & 00:17.8",
+          "visual_match": "Teal light-sweep entering and exiting the frosted card section"
+        }
+      ],
+      "music_mood": "Energetic, confident brass-funk / modern hip-hop instrumental groove that kicks in hard at 00:03.4.",
+      "music_ducks_under_speech": "Note: in this showcase reel the music plays loudly over the visuals (almost like a montage/preview track), though in a real talking-head export it would duck cleanly under speech."
+    },
+    "color_grade": "Major upgrade from BEFORE: the flat, warm-lit room behind the speaker is pulled way down into deep contrasty shadows with a cool teal/cyan accent glow on the left wall, while skin tones stay warm and natural so the speaker pops cleanly off the background."
+  },
+  "five_second_story": [
+    {
+      "range": "00:00–00:05",
+      "narrative": "Opens on a stark white card framing the talking head inside a centered vertical rectangle, with bold 'ChatGPT - 5' above, floating faint pink currency notes behind, and fine descriptive text below (00:00.0–00:01.2). At 00:01.2 the video box swaps to a giant black emblem with 'but no one's telling you / how to use it for Free' (00:01.2–00:03.4). At 00:03.4 it hard-cuts to the dark-graded speaker; 'STOP PAYING FOR / 20 AI SUBSCRIPTIONS.' pops onto his chest while 4 monochrome icons stagger in below (00:04.2–00:05.0)."
+    },
+    {
+      "range": "00:05–00:10",
+      "narrative": "The 4-icon row finishes popping in (00:05.0–00:06.2), then swaps at 00:06.4 to three dark pricing cards ($0, $20, $200) across the lower frame. At 00:07.0 a bright red diagonal line slices sharply across all three cards. At 00:07.8 a glowing neon-pink app icon pops in over the chest, flips/toggles with a second tile (00:08.4–00:09.6), and shoots upward off-screen at 00:09.8–00:10.4."
+    },
+    {
+      "range": "00:10–00:15",
+      "narrative": "At 00:10.8 a bright white dashboard/directory strip slides down into the top 30% of the screen while the speaker continues cleanly below with crisp white captions featuring mint-teal highlighted words ('told', 'one platform', 'unlimited access', 'them'). At 00:14.4 a glowing teal light-sweep washes over and blurs the speaker into the dark background."
+    },
+    {
+      "range": "00:15–00:20.23",
+      "narrative": "Over the dimmed, blurred speaker, three frosted-glass feature cards fade in one after another (00:14.6–00:15.4, 00:15.6–00:16.8, 00:17.0–00:17.6), each paired with a glowing teal category subtitle below ('Video Generators.', 'Image Generators.', 'Voice Cloners.'). At 00:17.8 a second teal light-sweep clears back to the sharp talking head, and at 00:19.2 a sleek dark translucent pill ('Read Caption!') fades in over his chest through 00:20.23."
+    }
+  ],
+  "sub_templates": [
+    {
+      "name": "White Editorial Inset Frame (Talking Head Inside Card)",
+      "start_time": "00:00.0",
+      "end_time": "00:01.2",
+      "keyframe_timestamp": 0.6,
+      "role": "hook",
+      "type": "b-roll replacement",
+      "is_broll_slot": true,
+      "broll_details": {
+        "framing": "Centered vertical portrait rectangle (~55% frame width) with soft drop shadow sitting on a stark white full-screen card, bold black headline above and small muted caption block below.",
+        "caption_and_effect_wrap": "Headline anchors cleanly above the media box, while a 2-line muted summary sits quietly underneath—zero overlap with the speaker's face.",
+        "talking_head_standin": "Already designed around the user's vertical talking head—frames them cleanly chest-up inside the inset box.",
+        "clip_orientation_compatibility": "Native vertical portrait slot; horizontal b-roll clips also work cleanly with center-crop (`object-fit: cover`)."
+      },
+      "frame_by_frame_description": "From 00:00.0 to 00:01.2 the stark white card holds the speaker inside a crisp centered inset frame with soft ambient shadow, bold black headline centered above, and clean fine print underneath.",
+      "visual_and_audio_elements": "Stark white (#F8F7F8), deep black sans-serif (#080808), soft gray drop shadow (#929292). Audio: clean light pop.",
+      "generalization": "Drop the floating pink ₹2000 currency notes and 'ChatGPT - 5' title—keep the clean white editorial card, bold top headline, inset media slot, and optional 2-line caption footer so it introduces any topic.",
+      "talking_head_fit": "User's talking head plays directly inside the centered portrait window (or swaps seamlessly for an uploaded vertical b-roll clip).",
+      "elasticity": "Works great as a snappy 1.2s–2s opening hook or stretches up to 3.5s for a full introductory sentence.",
+      "browser_feasibility": "100% browser-native CSS flexbox/card layout with box-shadow."
+    },
+    {
+      "name": "Bold Stacked Headline + 4-Icon Row Over Dark Talking Head",
+      "start_time": "00:03.8",
+      "end_time": "00:06.2",
+      "keyframe_timestamp": 5.2,
+      "role": "hook",
+      "type": "caption effect",
+      "is_broll_slot": false,
+      "broll_details": null,
+      "frame_by_frame_description": "Over the dark-graded talking head, a small uppercase lead-in ('STOP PAYING FOR') and heavy all-caps headline ('20 AI SUBSCRIPTIONS.') pop in over the lower chest at 00:04.0. Between 00:04.2 and 00:05.8, four square dark-bordered icon tiles pop in sequentially left-to-right directly underneath the headline.",
+      "visual_and_audio_elements": "Crisp white heavy sans-serif (#F7F7F7), subtle dark gradient scrim behind lower third, 4 monochrome white-on-dark icon tiles (#131210 / #242424). Audio: punch hit + 4 light UI pops.",
+      "generalization": "Replace the 4 AI brand logos (Perplexity, ChatGPT, Claude, ElevenLabs) with 4 generic category icons (calendar, dollar, chart, clock, heart, bolt) so it works for any 'stop wasting time/money on X' hook.",
+      "talking_head_fit": "Overlays directly across the speaker's lower chest with a subtle bottom dark vignette so text and icons stay razor-sharp over any shirt.",
+      "elasticity": "Stagger timing of the 4 icons adjusts automatically to fit 1 punchy sentence (2s) or 2 sentences (4s).",
+      "browser_feasibility": "100% browser-native CSS flex row + staggered scale/opacity keyframes + built-in SVG icons."
+    },
+    {
+      "name": "3-Card Pricing/Option Row with Red Diagonal Slash",
+      "start_time": "00:06.4",
+      "end_time": "00:07.6",
+      "keyframe_timestamp": 7.2,
+      "role": "middle",
+      "type": "moving-graphic segment",
+      "is_broll_slot": false,
+      "broll_details": null,
+      "frame_by_frame_description": "At 00:06.4 three dark mini-cards pop in side-by-side across the lower third of the talking head (00:06.4–00:06.8). At 00:07.0 a crisp crimson-red diagonal line draws swiftly from top-left to bottom-right across all three cards, finishing by 00:07.4 and holding briefly before clearing.",
+      "visual_and_audio_elements": "Dark UI cards (#1A1A1A) with white labels (#F7F7F7), sharp crimson slash (#E53935). Audio: crisp swipe/slash sound at 00:07.0.",
+      "generalization": "Swap the '$0 / $20 / $200' tier cards for any 3 short text cards (prices, old habits, myths, or fees) that the speaker is rejecting or crossing out.",
+      "talking_head_fit": "Sits cleanly across the bottom 30% of the talking head so the speaker's face and expression remain completely visible above it.",
+      "elasticity": "Cards can stagger in slowly over 1–2s and fire the red slash right on the speaker's punchline word (1.5s–3.5s total).",
+      "browser_feasibility": "Trivial in browser using 3 CSS flex cards and an SVG `<line>` animated via `stroke-dashoffset`."
+    },
+    {
+      "name": "Top-Split Dashboard Drawer with Teal-Highlight Captions",
+      "start_time": "00:10.6",
+      "end_time": "00:14.2",
+      "keyframe_timestamp": 12.6,
+      "role": "middle",
+      "type": "b-roll replacement",
+      "is_broll_slot": true,
+      "broll_details": {
+        "framing": "Full-width horizontal media drawer anchored to the top 30% of the frame, cleanly separated from the talking head occupying the lower 70%.",
+        "caption_and_effect_wrap": "Clean white captions with active mint-teal keyword highlights (#2DD4BF) sit over the speaker's lower chest, completely clear of the top drawer.",
+        "talking_head_standin": "Talking head stays live in the lower 70%; if no b-roll is uploaded, the top drawer can show a subtle zoomed/blurred secondary crop or a clean horizontal visual card.",
+        "clip_orientation_compatibility": "Ideal for wide/horizontal screen recordings, websites, or landscape b-roll; vertical clips crop cleanly into a horizontal strip via `object-fit: cover`."
+      },
+      "frame_by_frame_description": "At 00:10.8 a bright horizontal panel slides smoothly down from the top edge into the upper 30% of the frame, scrolling gently through grid items through 00:14.0 while the speaker continues below with beat-synced teal-highlighted captions.",
+      "visual_and_audio_elements": "Clean white top panel (#F2F1F2), dark talking-head lower frame (#141210), white captions with mint-teal accent (#2DD4BF). Audio: soft slide whoosh.",
+      "generalization": "The AI-tools directory screenshot is topic-specific. Generalize the top 30% zone as a swappable landscape b-roll/UI slot (with a clean neutral graphic grid fallback when no b-roll is supplied).",
+      "talking_head_fit": "Speaker stays anchored in the bottom 70% (automatically centered slightly downward using face detection so the top drawer never clips their forehead).",
+      "elasticity": "Naturally stretches from 2s to 6s across 1 or 2 full sentences.",
+      "browser_feasibility": "100% browser-native CSS `translateY` drawer + face-detection Y-offset for the speaker."
+    },
+    {
+      "name": "Teal Light-Sweep Blur + Sequential Frosted Glass Feature Cards",
+      "start_time": "00:14.4",
+      "end_time": "00:17.8",
+      "keyframe_timestamp": 16.2,
+      "role": "middle",
+      "type": "person effect",
+      "is_broll_slot": false,
+      "broll_details": null,
+      "frame_by_frame_description": "At 00:14.4 a glowing vertical teal light-sweep washes across the screen while the talking head dims and blurs smoothly into the background. Three frosted-glass square cards fade and scale in sequentially at center (00:14.6, 00:15.6, 00:17.0), each showing a title, short description, small icon badge, and a glowing teal category subtitle below. At 00:17.8 a second teal light-sweep clears back to sharp footage.",
+      "visual_and_audio_elements": "Dark blurred backdrop, translucent frosted card (rgba(255,255,255,0.1) + thin crisp border), mint-teal accent light & subtitle (#2DD4BF). Audio: airy teal sweep on entry and exit.",
+      "generalization": "Swap the 3 AI tool logos/blurbs (Wan 2.1, MagicQuill, Zonos) for any 2 to 4 feature/benefit points with generic SVG icons.",
+      "talking_head_fit": "Speaker remains subtly visible (dimmed + blurred) behind the glass cards so the video keeps human presence while showcasing structured points.",
+      "elasticity": "Easily adapts to 1 sentence (1–2 cards over 2s) or 2 sentences (3–4 cards over 4–6s).",
+      "browser_feasibility": "Fully browser-native using CSS `filter: blur(8px) brightness(0.45)`, `backdrop-filter: blur(12px)`, and a lightweight CSS gradient light-sweep."
+    },
+    {
+      "name": "Minimal Dark Glass CTA Pill ('Read Caption!')",
+      "start_time": "00:19.0",
+      "end_time": "00:20.2",
+      "keyframe_timestamp": 19.6,
+      "role": "call to action",
+      "type": "caption effect",
+      "is_broll_slot": false,
+      "broll_details": null,
+      "frame_by_frame_description": "Over the sharp dark-graded talking head, a compact dark rounded-rectangle pill with a subtle thin border fades/scales in cleanly over the lower chest at 00:19.2 and holds steady through 00:20.2.",
+      "visual_and_audio_elements": "Dark translucent pill (#1A1A1A at ~80% opacity), subtle light border, crisp white medium sans-serif (#F7F7F7). Audio: soft subtle pop.",
+      "generalization": "Already 100% generalizable—works for any short closing CTA ('Read Caption!', 'Link in Bio', 'Save This').",
+      "talking_head_fit": "Floats cleanly over the lower chest without crowding the speaker's face.",
+      "elasticity": "Holds cleanly for 1.2s–3s on the final sentence.",
+      "browser_feasibility": "Trivial CSS pill with opacity/scale ease."
+    }
+  ],
+  "skipped_moments": [
+    {
+      "timestamp_range": "00:01.2–00:03.4",
+      "moment": "Giant OpenAI emblem with floating pink ₹2000 notes",
+      "reason": "Too specific to ChatGPT and Indian currency visuals; would feel out of place on unrelated topics."
+    },
+    {
+      "timestamp_range": "00:07.8–00:10.4",
+      "moment": "Glowing Instagram logo toggle and fly-up wipe",
+      "reason": "Heavily tied to the Instagram icon brand graphic."
+    }
+  ],
+  "honest_notes": [
+    "In this showcase reel the funk-brass music track sits very loud in the mix, so individual soft UI click stems under the music were inferred where synced with crisp visual pops.",
+    "The exact font name isn't embedded; the UI cards use a clean neo-grotesque sans-serif (Inter/SF Pro feel)."
+  ]
+}
